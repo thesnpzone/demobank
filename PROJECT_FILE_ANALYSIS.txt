@@ -1,0 +1,129 @@
+# Bank Quiz App - File Analysis Report
+Generated on: December 25, 2025
+
+## Project Overview
+This is a Next.js-based Bank Quiz Application built with React, TypeScript, and Tailwind CSS. The app includes quiz functionality with start, question, results, and navigation components.
+
+## File Structure Analysis
+
+### Root Directory Files
+
+#### Configuration Files (ESSENTIAL)
+- `package.json` - Project dependencies and scripts (ESSENTIAL)
+- `tsconfig.json` - TypeScript configuration (ESSENTIAL)
+- `next.config.mjs` - Next.js configuration (ESSENTIAL)
+- `postcss.config.mjs` - PostCSS configuration for Tailwind (ESSENTIAL)
+- `components.json` - shadcn/ui configuration (ESSENTIAL)
+- `tailwind.config.ts` - Tailwind CSS configuration (ESSENTIAL - assumed present)
+- `next-env.d.ts` - Next.js TypeScript declarations (ESSENTIAL)
+
+#### Lock Files (Keep ONE)
+- `package-lock.json` - npm lock file (UNNECESSARY - conflicts with pnpm)
+- `pnpm-lock.yaml` - pnpm lock file (ESSENTIAL - since project uses pnpm)
+
+#### Documentation
+- `SETUP_AND_RUN_GUIDE.md` - Setup instructions (USEFUL)
+- `.gitignore` - Git ignore rules (ESSENTIAL)
+
+#### Build/Generated Files (AUTO-GENERATED)
+- `.next/` - Next.js build output (AUTO-GENERATED - can be deleted)
+- `node_modules/` - Dependencies (AUTO-GENERATED - can be deleted)
+
+### App Directory (ESSENTIAL)
+- `app/layout.tsx` - Root layout component (ESSENTIAL)
+- `app/page.jsx` - Main quiz page component (ESSENTIAL)
+- `app/globals.css` - Global styles (ESSENTIAL)
+
+### Components Directory (ESSENTIAL)
+#### Core Quiz Components
+- `components/quiz-start.jsx` - Quiz start screen (ESSENTIAL)
+- `components/quiz-question.jsx` - Question display component (ESSENTIAL)
+- `components/quiz-results.jsx` - Results display component (ESSENTIAL)
+- `components/quiz-navigation.jsx` - Quiz navigation (ESSENTIAL)
+- `components/theme-provider.tsx` - Theme provider (ESSENTIAL)
+
+#### UI Components Library (PARTIALLY USED)
+The `components/ui/` directory contains shadcn/ui components. Many are UNUSED:
+
+**USED COMPONENTS:**
+- `button.tsx` - Used in quiz components (ESSENTIAL)
+- `card.tsx` - Used in quiz components (ESSENTIAL)
+- `progress.tsx` - Used in quiz components (ESSENTIAL)
+- `badge.tsx` - Used in quiz components (ESSENTIAL)
+
+**UNUSED COMPONENTS (Safe to Delete):**
+- `accordion.tsx`, `alert-dialog.tsx`, `alert.tsx`, `aspect-ratio.tsx`
+- `avatar.tsx`, `breadcrumb.tsx`, `button-group.tsx`, `calendar.tsx`
+- `carousel.tsx`, `chart.tsx`, `checkbox.tsx`, `collapsible.tsx`
+- `command.tsx`, `context-menu.tsx`, `dialog.tsx`, `drawer.tsx`
+- `dropdown-menu.tsx`, `empty.tsx`, `field.tsx`, `form.tsx`
+- `hover-card.tsx`, `input-group.tsx`, `input-otp.tsx`, `input.tsx`
+- `item.tsx`, `kbd.tsx`, `label.tsx`, `menubar.tsx`
+- `navigation-menu.tsx`, `pagination.tsx`, `popover.tsx`
+- `radio-group.tsx`, `resizable.tsx`, `scroll-area.tsx`, `select.tsx`
+- `separator.tsx`, `sheet.tsx`, `sidebar.tsx`, `skeleton.tsx`
+- `slider.tsx`, `sonner.tsx`, `spinner.tsx`, `switch.tsx`
+- `table.tsx`, `tabs.tsx`, `textarea.tsx`, `toast.tsx`, `toaster.tsx`
+- `toggle-group.tsx`, `toggle.tsx`, `tooltip.tsx`
+
+### Data Directory (ESSENTIAL)
+- `data/quiz-questions.jsx` - Quiz questions data (ESSENTIAL)
+
+### Hooks Directory (PARTIALLY USED)
+- `hooks/use-mobile.ts` - Mobile detection hook (USED in components)
+- `hooks/use-toast.ts` - Toast notifications hook (USED in components)
+
+### Lib Directory (ESSENTIAL)
+- `lib/utils.ts` - Utility functions (ESSENTIAL)
+
+### Public Directory (PARTIALLY USED)
+**USED ASSETS:**
+- `public/icon.svg` - App icon (USED)
+- `public/placeholder-user.jpg` - User placeholder (USED in components)
+
+**UNUSED ASSETS (Safe to Delete):**
+- `public/apple-icon.png`
+- `public/icon-dark-32x32.png`
+- `public/icon-light-32x32.png`
+- `public/placeholder-logo.png`
+- `public/placeholder-logo.svg`
+- `public/placeholder.jpg`
+- `public/placeholder.svg`
+
+### Styles Directory (DUPLICATE)
+- `styles/globals.css` - Global styles (DUPLICATE of app/globals.css - can be deleted)
+
+## Summary of Unnecessary Files
+
+### Files Safe to Delete:
+1. **Lock file conflict**: `package-lock.json` (keep `pnpm-lock.yaml`)
+2. **Build artifacts**: `.next/` directory
+3. **Dependencies**: `node_modules/` directory
+4. **Duplicate styles**: `styles/globals.css`
+5. **Unused UI components**: ~50+ unused shadcn/ui components in `components/ui/`
+6. **Unused assets**: Most files in `public/` except `icon.svg` and `placeholder-user.jpg`
+
+### Files to Keep:
+- All configuration files (package.json, tsconfig.json, etc.)
+- Core app files (app/, components/quiz-*.jsx, data/, lib/)
+- Used UI components (button.tsx, card.tsx, progress.tsx, badge.tsx)
+- Used hooks (use-mobile.ts, use-toast.ts)
+- Essential public assets (icon.svg, placeholder-user.jpg)
+- Documentation (SETUP_AND_RUN_GUIDE.md)
+
+## Recommendations
+
+1. **Clean up lock files**: Remove `package-lock.json` since you're using pnpm
+2. **Remove unused UI components**: Delete ~50 unused shadcn/ui components
+3. **Clean public assets**: Remove unused placeholder images
+4. **Remove duplicate styles**: Delete `styles/globals.css`
+5. **Regular cleanup**: Delete `.next/` and `node_modules/` before archiving
+
+## Project Size Reduction
+By removing unnecessary files, you can reduce the project size by approximately:
+- 50+ unused UI component files
+- 7+ unused public assets
+- Duplicate styles file
+- Build artifacts (regenerated on build)
+
+This will make the project cleaner and easier to maintain.
